@@ -29,9 +29,9 @@ I build practical applications with a focus on backend systems, API design, data
 - **[CHATTI](https://github.com/gmakolo/CHATTI)** — Flask and Flask-SocketIO social messaging application with live conversations, friend workflows, and an opportunities area.
 - **[AJUMA FASHION HUB](https://github.com/gmakolo/AJUMA-S-FASHION-HUB)** — Go web application for a member fashion community, with account workflows, a design gallery, and uploaded media.
 - **[CampusFlow](https://github.com/gmakolo/CampusFlow)** — Collaborative Python command-line ticket manager with search, reporting, workflow controls, and automated tests. The README documents remaining integration work.
-- **[TournamentLab](https://github.com/gmakolo/Mystery-Island-Adventure/tree/main/tournamentLab)** — Python command-line tournament manager with fixtures, results, standings, JSON save files, and tests. It lives inside the Mystery Island Adventure repository.
+- **[TournamentLab](https://github.com/gmakolo/PROJECT-HUB/tree/main/tournamentLab)** — Python command-line tournament manager with fixtures, results, standings, JSON save files, and tests. It lives inside the Project Hub repository.
 
-**[Mystery Island Adventure](https://github.com/gmakolo/Mystery-Island-Adventure/tree/main/MYSTRY-ISLAND-ADVENTURE)** is a small Python terminal exploration prototype; its README describes the current implementation accurately.
+**[Mystery Island Adventure](https://github.com/gmakolo/PROJECT-HUB/tree/main/MYSTRY-ISLAND-ADVENTURE)** is a small Python terminal exploration prototype; its README describes the current implementation accurately.
 
 ## Currently learning
 
