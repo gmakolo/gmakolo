@@ -134,7 +134,7 @@ I build practical applications with a focus on **backend systems, API design, da
 
 ### 🛠️ How I build
 
-| | |
+| Principle | In practice |
 | --- | --- |
 | 🧱 **Data first** | Relational models, migrations and constraints that keep bad data out |
 | 🔐 **Secure by default** | Hashed passwords, JWT and session auth, CSRF protection, rate limiting |
